@@ -1,3 +1,6 @@
+Copyright (c) 2024 Microsoft Edge.
+All Right Reserved.
+
 # Edge AI Reference Kits for OpenVINO™ Toolkit
 
 [![Apache License Version 2.0](https://img.shields.io/badge/license-Apache_2.0-green.svg)](https://github.com/openvinotoolkit/openvino_build_deploy/blob/master/LICENSE.txt)
