@@ -16,7 +16,7 @@ onnx==1.16.1
 torch==2.4.1
 torchvision==0.19.1
 torchaudio==2.4.1
-transformers==4.45.2
+transformers==4.52.1
 tf_keras==2.17.0
 
 # others
