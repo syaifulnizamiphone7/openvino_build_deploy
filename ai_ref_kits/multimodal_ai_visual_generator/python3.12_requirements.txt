@@ -30,7 +30,7 @@ scipy==1.14.1
 # other dependencies that are pinned to a specific version to avoid
 # compatibility issues or vulnerabilities
 scikit-image==0.24.0
-setuptools==75.1.0
+setuptools==78.1.1
 
 gradio==5.1.0
 SpeechRecognition==3.10.4
