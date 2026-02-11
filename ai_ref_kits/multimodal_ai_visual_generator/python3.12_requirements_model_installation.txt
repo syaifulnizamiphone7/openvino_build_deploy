@@ -58,7 +58,7 @@ optimum==1.20.0
 optimum-intel==1.17.0
 packaging==24.1
 pandas==2.2.2
-pillow==10.3.0
+pillow==12.1.1
 protobuf==5.27.1
 psutil==6.0.0
 pyarrow==16.1.0
